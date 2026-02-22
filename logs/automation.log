@@ -1,0 +1,158 @@
+2026-02-22 11:32:20 INFO  Utils - [TestNG] Running:
+  C:\Users\deepa.jangid\Downloads\Project\PetStoreAutomation\testng.xml
+
+2026-02-22 11:34:00 INFO  Utils - [TestNG] Running:
+  C:\Users\deepa.jangid\Downloads\Project\PetStoreAutomation\testng.xml
+
+2026-02-22 11:35:29 INFO  Utils - [TestNG] Running:
+  C:\Users\deepa.jangid\Downloads\Project\PetStoreAutomation\testng.xml
+
+2026-02-22 11:35:29 INFO  UserTests - ========== Test Data Setup Started ==========
+2026-02-22 11:35:30 INFO  UserTests - Generated User Test Data: api.payload.User@47df5041
+2026-02-22 11:35:30 INFO  UserTests - ========== Test Data Setup Completed ==========
+2026-02-22 11:35:30 INFO  UserTests - ========== Creating New User ==========
+2026-02-22 11:35:30 INFO  UserTests - Sending POST request to create user
+2026-02-22 11:35:32 INFO  UserTests - Response Status Code: 200
+2026-02-22 11:35:32 INFO  UserTests - User created successfully.
+2026-02-22 11:35:32 INFO  UserTests - ========== Fetching Created User ==========
+2026-02-22 11:35:32 INFO  UserTests - Fetching user with username: dana.bins
+2026-02-22 11:35:34 INFO  UserTests - Response Status Code: 200
+2026-02-22 11:35:34 INFO  UserTests - User details retrieved successfully.
+2026-02-22 11:35:34 INFO  UserTests - ========== Updating User Details ==========
+2026-02-22 11:35:34 INFO  UserTests - Updated Payload: api.payload.User@47df5041
+2026-02-22 11:35:35 INFO  UserTests - Update Response Status Code: 200
+2026-02-22 11:35:35 INFO  UserTests - Validating updated user details...
+2026-02-22 11:35:36 INFO  UserTests - Validation Status Code: 200
+2026-02-22 11:35:36 INFO  UserTests - User update validated successfully.
+2026-02-22 11:35:36 INFO  UserTests - ========== Deleting User ==========
+2026-02-22 11:35:36 INFO  UserTests - Deleting user with username: dana.bins
+2026-02-22 11:35:38 INFO  UserTests - Delete Response Status Code: 200
+2026-02-22 11:35:38 INFO  UserTests - User deleted successfully.
+2026-02-22 11:59:40 INFO  Utils - [TestNG] Running:
+  C:\Users\deepa.jangid\Downloads\Project\PetStoreAutomation\testng.xml
+
+2026-02-22 11:59:40 INFO  UserTests2 - ========== Test Data Setup Started ==========
+2026-02-22 11:59:41 INFO  UserTests2 - Generated User Test Data: api.payload.User@b5ac0c1
+2026-02-22 11:59:41 INFO  UserTests2 - ========== Test Data Setup Completed ==========
+2026-02-22 11:59:41 INFO  UserTests2 - ========== Creating New User ==========
+2026-02-22 11:59:41 INFO  UserTests2 - Sending POST request to create user
+2026-02-22 11:59:44 INFO  UserTests2 - Response Status Code: 200
+2026-02-22 11:59:44 INFO  UserTests2 - User created successfully.
+2026-02-22 11:59:44 INFO  UserTests2 - ========== Fetching Created User ==========
+2026-02-22 11:59:44 INFO  UserTests2 - Fetching user with username: burma.heller
+2026-02-22 11:59:46 INFO  UserTests2 - Response Status Code: 200
+2026-02-22 11:59:46 INFO  UserTests2 - User details retrieved successfully.
+2026-02-22 11:59:46 INFO  UserTests2 - ========== Updating User Details ==========
+2026-02-22 11:59:46 INFO  UserTests2 - Updated Payload: api.payload.User@b5ac0c1
+2026-02-22 11:59:46 INFO  UserTests2 - ========== Deleting User ==========
+2026-02-22 11:59:46 INFO  UserTests2 - Deleting user with username: burma.heller
+2026-02-22 11:59:47 INFO  UserTests2 - Delete Response Status Code: 200
+2026-02-22 11:59:47 INFO  UserTests2 - User deleted successfully.
+2026-02-22 12:01:25 INFO  Utils - [TestNG] Running:
+  C:\Users\deepa.jangid\Downloads\Project\PetStoreAutomation\testng.xml
+
+2026-02-22 12:01:26 INFO  UserTests2 - ========== Test Data Setup Started ==========
+2026-02-22 12:01:26 INFO  UserTests2 - Generated User Test Data: api.payload.User@805e72e
+2026-02-22 12:01:26 INFO  UserTests2 - ========== Test Data Setup Completed ==========
+2026-02-22 12:01:26 INFO  UserTests2 - ========== Creating New User ==========
+2026-02-22 12:01:26 INFO  UserTests2 - Sending POST request to create user
+2026-02-22 12:01:29 INFO  UserTests2 - Response Status Code: 200
+2026-02-22 12:01:29 INFO  UserTests2 - User created successfully.
+2026-02-22 12:01:29 INFO  UserTests2 - ========== Fetching Created User ==========
+2026-02-22 12:01:29 INFO  UserTests2 - Fetching user with username: duncan.luettgen
+2026-02-22 12:01:30 INFO  UserTests2 - Response Status Code: 200
+2026-02-22 12:01:30 INFO  UserTests2 - User details retrieved successfully.
+2026-02-22 12:01:30 INFO  UserTests2 - ========== Updating User Details ==========
+2026-02-22 12:01:30 INFO  UserTests2 - Updated Payload: api.payload.User@805e72e
+2026-02-22 12:01:31 INFO  UserTests2 - Update Response Status Code: 200
+2026-02-22 12:01:31 INFO  UserTests2 - Validating updated user details...
+2026-02-22 12:01:33 INFO  UserTests2 - Validation Status Code: 200
+2026-02-22 12:01:33 INFO  UserTests2 - User update validated successfully.
+2026-02-22 12:01:33 INFO  UserTests2 - ========== Deleting User ==========
+2026-02-22 12:01:33 INFO  UserTests2 - Deleting user with username: duncan.luettgen
+2026-02-22 12:01:35 INFO  UserTests2 - Delete Response Status Code: 200
+2026-02-22 12:01:35 INFO  UserTests2 - User deleted successfully.
+2026-02-22 12:09:54 INFO  UserTests2 - ========== Test Data Setup Started ==========
+2026-02-22 12:09:54 INFO  UserTests2 - Generated User Test Data: api.payload.User@6401188a
+2026-02-22 12:09:54 INFO  UserTests2 - ========== Test Data Setup Completed ==========
+2026-02-22 12:09:54 INFO  UserTests2 - ========== Creating New User ==========
+2026-02-22 12:09:54 INFO  UserTests2 - Sending POST request to create user
+2026-02-22 12:09:57 INFO  UserTests2 - Response Status Code: 200
+2026-02-22 12:09:57 INFO  UserTests2 - User created successfully.
+2026-02-22 12:09:57 INFO  UserTests2 - ========== Fetching Created User ==========
+2026-02-22 12:09:57 INFO  UserTests2 - Fetching user with username: zackary.bradtke
+2026-02-22 12:09:58 INFO  UserTests2 - Response Status Code: 200
+2026-02-22 12:09:58 INFO  UserTests2 - User details retrieved successfully.
+2026-02-22 12:09:58 INFO  UserTests2 - ========== Updating User Details ==========
+2026-02-22 12:09:58 INFO  UserTests2 - Updated Payload: api.payload.User@6401188a
+2026-02-22 12:09:59 INFO  UserTests2 - Update Response Status Code: 200
+2026-02-22 12:09:59 INFO  UserTests2 - Validating updated user details...
+2026-02-22 12:10:01 INFO  UserTests2 - Validation Status Code: 200
+2026-02-22 12:10:01 INFO  UserTests2 - User update validated successfully.
+2026-02-22 12:10:01 INFO  UserTests2 - ========== Deleting User ==========
+2026-02-22 12:10:01 INFO  UserTests2 - Deleting user with username: zackary.bradtke
+2026-02-22 12:10:03 INFO  UserTests2 - Delete Response Status Code: 200
+2026-02-22 12:10:03 INFO  UserTests2 - User deleted successfully.
+2026-02-22 12:10:26 INFO  UserTests2 - ========== Test Data Setup Started ==========
+2026-02-22 12:10:26 INFO  UserTests2 - Generated User Test Data: api.payload.User@6401188a
+2026-02-22 12:10:26 INFO  UserTests2 - ========== Test Data Setup Completed ==========
+2026-02-22 12:10:26 INFO  UserTests2 - ========== Creating New User ==========
+2026-02-22 12:10:26 INFO  UserTests2 - Sending POST request to create user
+2026-02-22 12:10:29 INFO  UserTests2 - Response Status Code: 200
+2026-02-22 12:10:29 INFO  UserTests2 - User created successfully.
+2026-02-22 12:10:29 INFO  UserTests2 - ========== Fetching Created User ==========
+2026-02-22 12:10:29 INFO  UserTests2 - Fetching user with username: jerrell.powlowski
+2026-02-22 12:10:30 INFO  UserTests2 - Response Status Code: 200
+2026-02-22 12:10:30 INFO  UserTests2 - User details retrieved successfully.
+2026-02-22 12:10:30 INFO  UserTests2 - ========== Updating User Details ==========
+2026-02-22 12:10:30 INFO  UserTests2 - Updated Payload: api.payload.User@6401188a
+2026-02-22 12:10:31 INFO  UserTests2 - Update Response Status Code: 200
+2026-02-22 12:10:31 INFO  UserTests2 - Validating updated user details...
+2026-02-22 12:10:34 INFO  UserTests2 - Validation Status Code: 200
+2026-02-22 12:10:34 INFO  UserTests2 - User update validated successfully.
+2026-02-22 12:10:34 INFO  UserTests2 - ========== Deleting User ==========
+2026-02-22 12:10:34 INFO  UserTests2 - Deleting user with username: jerrell.powlowski
+2026-02-22 12:10:35 INFO  UserTests2 - Delete Response Status Code: 200
+2026-02-22 12:10:35 INFO  UserTests2 - User deleted successfully.
+2026-02-22 12:13:08 INFO  UserTests2 - ========== Test Data Setup Started ==========
+2026-02-22 12:13:08 INFO  UserTests2 - Generated User Test Data: api.payload.User@6401188a
+2026-02-22 12:13:08 INFO  UserTests2 - ========== Test Data Setup Completed ==========
+2026-02-22 12:13:08 INFO  UserTests2 - ========== Creating New User ==========
+2026-02-22 12:13:08 INFO  UserTests2 - Sending POST request to create user
+2026-02-22 12:13:11 INFO  UserTests2 - Response Status Code: 200
+2026-02-22 12:13:11 INFO  UserTests2 - User created successfully.
+2026-02-22 12:13:11 INFO  UserTests2 - ========== Fetching Created User ==========
+2026-02-22 12:13:11 INFO  UserTests2 - Fetching user with username: ivory.barrows
+2026-02-22 12:13:12 INFO  UserTests2 - Response Status Code: 200
+2026-02-22 12:13:12 INFO  UserTests2 - User details retrieved successfully.
+2026-02-22 12:13:12 INFO  UserTests2 - ========== Updating User Details ==========
+2026-02-22 12:13:12 INFO  UserTests2 - Updated Payload: api.payload.User@6401188a
+2026-02-22 12:13:14 INFO  UserTests2 - Update Response Status Code: 200
+2026-02-22 12:13:14 INFO  UserTests2 - Validating updated user details...
+2026-02-22 12:13:15 INFO  UserTests2 - Validation Status Code: 200
+2026-02-22 12:13:15 INFO  UserTests2 - User update validated successfully.
+2026-02-22 12:13:15 INFO  UserTests2 - ========== Deleting User ==========
+2026-02-22 12:13:15 INFO  UserTests2 - Deleting user with username: ivory.barrows
+2026-02-22 12:13:16 INFO  UserTests2 - Delete Response Status Code: 200
+2026-02-22 12:13:16 INFO  UserTests2 - User deleted successfully.
+2026-02-22 12:18:53 INFO  UserTests2 - ========== Test Data Setup Started ==========
+2026-02-22 12:18:54 INFO  UserTests2 - Generated User Test Data: api.payload.User@6401188a
+2026-02-22 12:18:54 INFO  UserTests2 - ========== Test Data Setup Completed ==========
+2026-02-22 12:18:54 INFO  UserTests2 - ========== Creating New User ==========
+2026-02-22 12:18:54 INFO  UserTests2 - Sending POST request to create user
+2026-02-22 12:18:58 INFO  UserTests2 - Response Status Code: 200
+2026-02-22 12:18:58 INFO  UserTests2 - User created successfully.
+2026-02-22 12:18:58 INFO  UserTests2 - ========== Fetching Created User ==========
+2026-02-22 12:18:58 INFO  UserTests2 - Fetching user with username: krystle.lakin
+2026-02-22 12:18:59 INFO  UserTests2 - Response Status Code: 200
+2026-02-22 12:18:59 INFO  UserTests2 - User details retrieved successfully.
+2026-02-22 12:18:59 INFO  UserTests2 - ========== Updating User Details ==========
+2026-02-22 12:18:59 INFO  UserTests2 - Updated Payload: api.payload.User@6401188a
+2026-02-22 12:19:00 INFO  UserTests2 - Update Response Status Code: 200
+2026-02-22 12:19:00 INFO  UserTests2 - Validating updated user details...
+2026-02-22 12:19:02 INFO  UserTests2 - Validation Status Code: 200
+2026-02-22 12:19:02 INFO  UserTests2 - User update validated successfully.
+2026-02-22 12:19:02 INFO  UserTests2 - ========== Deleting User ==========
+2026-02-22 12:19:02 INFO  UserTests2 - Deleting user with username: krystle.lakin
+2026-02-22 12:19:03 INFO  UserTests2 - Delete Response Status Code: 200
+2026-02-22 12:19:03 INFO  UserTests2 - User deleted successfully.

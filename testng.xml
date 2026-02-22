@@ -1,0 +1,17 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+
+<suite name="PetStoreSuite">
+
+    <listeners>
+        <listener class-name="api.utilities.ExtentListenerClass"/>
+    </listeners>
+
+    <test name="UserTests">
+
+        <classes>
+            <class name="api.test.UserTests2"/>
+        </classes>
+
+    </test>
+
+</suite>
