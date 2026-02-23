@@ -18,7 +18,18 @@ public class Routes {
     public static String update_url =base_url+"/user/{username}";
     public static String delete_url=base_url+"/user/{username}";
 
+    // pet
+
+    //public static String UPDATE_PET = "/pet";
+
+        public static String POST_PET = base_url+ "/pet";
+        //public static String GET_PET =  base_url+"/pet";
+    public static String UPDATE_PET = base_url+"/pet";;
+        //public static String DELETE_PET =  base_url+"/pet";
+    public static String GET_PET = base_url + "/pet/{petId}";
+    public static String DELETE_PET = base_url + "/pet/{petId}";
+    }
 
 
 
-}
+

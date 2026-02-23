@@ -156,3 +156,139 @@
 2026-02-22 12:19:02 INFO  UserTests2 - Deleting user with username: krystle.lakin
 2026-02-22 12:19:03 INFO  UserTests2 - Delete Response Status Code: 200
 2026-02-22 12:19:03 INFO  UserTests2 - User deleted successfully.
+2026-02-23 23:11:51 INFO  Utils - [TestNG] Running:
+  C:\Users\deepa.jangid\AppData\Local\JetBrains\IntelliJIdea2025.2\temp-testng-customsuite.xml
+
+2026-02-23 23:14:38 INFO  Utils - [TestNG] Running:
+  C:\Users\deepa.jangid\AppData\Local\JetBrains\IntelliJIdea2025.2\temp-testng-customsuite.xml
+
+2026-02-23 23:14:57 INFO  Utils - [TestNG] Running:
+  C:\Users\deepa.jangid\AppData\Local\JetBrains\IntelliJIdea2025.2\temp-testng-customsuite.xml
+
+2026-02-23 23:15:44 INFO  Utils - [TestNG] Running:
+  C:\Users\deepa.jangid\AppData\Local\JetBrains\IntelliJIdea2025.2\temp-testng-customsuite.xml
+
+2026-02-23 23:15:44 INFO  PetTests - ========== Test Data Setup Started ==========
+2026-02-23 23:15:44 INFO  PetTests - Generated User Test Data: api.payload.Pet@26fb628
+2026-02-23 23:15:44 INFO  PetTests - ========== Test Data Setup Completed ==========
+2026-02-23 23:15:44 INFO  PetTests - ========== Creating New Pet ==========
+2026-02-23 23:15:44 INFO  PetTests - Sending POST request to create pet
+2026-02-23 23:15:49 INFO  PetTests - User created successfully.
+2026-02-23 23:15:49 INFO  PetTests - ========== Fetching Created Pet ==========
+2026-02-23 23:15:49 INFO  PetTests - Fetching pet with petid: 0
+2026-02-23 23:15:49 INFO  PetTests - ========== Updating Pet Details ==========
+2026-02-23 23:15:49 INFO  PetTests - ========== Deleting User ==========
+2026-02-23 23:16:55 INFO  Utils - [TestNG] Running:
+  C:\Users\deepa.jangid\AppData\Local\JetBrains\IntelliJIdea2025.2\temp-testng-customsuite.xml
+
+2026-02-23 23:16:55 INFO  PetTests - ========== Test Data Setup Started ==========
+2026-02-23 23:16:55 INFO  PetTests - Generated User Test Data: api.payload.Pet@5d465e4b
+2026-02-23 23:16:55 INFO  PetTests - ========== Test Data Setup Completed ==========
+2026-02-23 23:16:56 INFO  PetTests - ========== Creating New Pet ==========
+2026-02-23 23:16:56 INFO  PetTests - Sending POST request to create pet
+2026-02-23 23:16:59 INFO  PetTests - User created successfully.
+2026-02-23 23:16:59 INFO  PetTests - ========== Fetching Created Pet ==========
+2026-02-23 23:16:59 INFO  PetTests - Fetching pet with petid: 0
+2026-02-23 23:16:59 INFO  PetTests - ========== Updating Pet Details ==========
+2026-02-23 23:16:59 INFO  PetTests - ========== Deleting User ==========
+2026-02-23 23:20:04 INFO  Utils - [TestNG] Running:
+  C:\Users\deepa.jangid\AppData\Local\JetBrains\IntelliJIdea2025.2\temp-testng-customsuite.xml
+
+2026-02-23 23:20:04 INFO  PetTests - ========== Test Data Setup Started ==========
+2026-02-23 23:20:04 INFO  PetTests - Generated User Test Data: api.payload.Pet@51df223b
+2026-02-23 23:20:04 INFO  PetTests - ========== Test Data Setup Completed ==========
+2026-02-23 23:20:04 INFO  PetTests - ========== Creating New Pet ==========
+2026-02-23 23:20:04 INFO  PetTests - Sending POST request to create pet
+2026-02-23 23:20:07 INFO  PetTests - User created successfully.
+2026-02-23 23:20:07 INFO  PetTests - ========== Fetching Created Pet ==========
+2026-02-23 23:20:07 INFO  PetTests - Fetching pet with petid: 0
+2026-02-23 23:20:09 INFO  PetTests - Response Status Code: 404
+2026-02-23 23:20:09 INFO  PetTests - ========== Updating Pet Details ==========
+2026-02-23 23:20:09 INFO  PetTests - ========== Deleting User ==========
+2026-02-23 23:25:03 INFO  Utils - [TestNG] Running:
+  C:\Users\deepa.jangid\AppData\Local\JetBrains\IntelliJIdea2025.2\temp-testng-customsuite.xml
+
+2026-02-23 23:25:03 INFO  PetTests - ========== Test Data Setup Started ==========
+2026-02-23 23:25:03 INFO  PetTests - Generated User Test Data: api.payload.Pet@76a36b71
+2026-02-23 23:25:03 INFO  PetTests - ========== Test Data Setup Completed ==========
+2026-02-23 23:25:03 INFO  PetTests - ========== Creating New Pet ==========
+2026-02-23 23:25:03 INFO  PetTests - Sending POST request to create pet
+2026-02-23 23:25:07 INFO  PetTests - User created successfully.
+2026-02-23 23:25:07 INFO  PetTests - ========== Fetching Created Pet ==========
+2026-02-23 23:25:07 INFO  PetTests - Fetching pet with petid: 0
+2026-02-23 23:25:09 INFO  PetTests - Response Status Code: 404
+2026-02-23 23:25:09 INFO  PetTests - ========== Updating Pet Details ==========
+2026-02-23 23:25:11 INFO  PetTests - ========== Deleting User ==========
+2026-02-23 23:25:53 INFO  Utils - [TestNG] Running:
+  C:\Users\deepa.jangid\AppData\Local\JetBrains\IntelliJIdea2025.2\temp-testng-customsuite.xml
+
+2026-02-23 23:25:53 INFO  PetTests - ========== Test Data Setup Started ==========
+2026-02-23 23:25:53 INFO  PetTests - Generated User Test Data: api.payload.Pet@5e8f9e2d
+2026-02-23 23:25:53 INFO  PetTests - ========== Test Data Setup Completed ==========
+2026-02-23 23:25:53 INFO  PetTests - ========== Creating New Pet ==========
+2026-02-23 23:25:53 INFO  PetTests - Sending POST request to create pet
+2026-02-23 23:25:57 INFO  PetTests - User created successfully.
+2026-02-23 23:25:57 INFO  PetTests - ========== Fetching Created Pet ==========
+2026-02-23 23:25:57 INFO  PetTests - Fetching pet with petid: 0
+2026-02-23 23:25:59 INFO  PetTests - Response Status Code: 404
+2026-02-23 23:25:59 INFO  PetTests - ========== Updating Pet Details ==========
+2026-02-23 23:25:59 INFO  PetTests - ========== Deleting User ==========
+2026-02-23 23:31:12 INFO  Utils - [TestNG] Running:
+  C:\Users\deepa.jangid\AppData\Local\JetBrains\IntelliJIdea2025.2\temp-testng-customsuite.xml
+
+2026-02-23 23:31:12 INFO  PetTests - ========== Test Data Setup Started ==========
+2026-02-23 23:31:12 INFO  PetTests - Generated User Test Data: api.payload.Pet@78aea4b9
+2026-02-23 23:31:12 INFO  PetTests - ========== Test Data Setup Completed ==========
+2026-02-23 23:31:12 INFO  PetTests - ========== Creating New Pet ==========
+2026-02-23 23:31:16 INFO  PetTests - Pet created successfully with ID: 9223372036854775807
+2026-02-23 23:31:16 INFO  PetTests - ========== Fetching Created Pet ==========
+2026-02-23 23:31:16 INFO  PetTests - Fetching pet with petid: 9223372036854775807
+2026-02-23 23:31:16 INFO  PetTests - ========== Updating Pet Details ==========
+2026-02-23 23:31:18 INFO  PetTests - User update validated successfully.
+2026-02-23 23:31:18 INFO  PetTests - ========== Deleting User ==========
+2026-02-23 23:33:41 INFO  Utils - [TestNG] Running:
+  C:\Users\deepa.jangid\AppData\Local\JetBrains\IntelliJIdea2025.2\temp-testng-customsuite.xml
+
+2026-02-23 23:33:41 INFO  PetTests - ========== Test Data Setup Started ==========
+2026-02-23 23:33:41 INFO  PetTests - Generated User Test Data: api.payload.Pet@2a65bb85
+2026-02-23 23:33:41 INFO  PetTests - ========== Test Data Setup Completed ==========
+2026-02-23 23:33:41 INFO  PetTests - ========== Creating New Pet ==========
+2026-02-23 23:33:45 INFO  PetTests - Pet created successfully with ID: 9223372036854775807
+2026-02-23 23:33:45 INFO  PetTests - ========== Fetching Created Pet ==========
+2026-02-23 23:33:45 INFO  PetTests - Fetching pet with petid: 9223372036854775807
+2026-02-23 23:33:47 INFO  PetTests - Response Status Code: 405
+2026-02-23 23:33:47 INFO  PetTests - ========== Updating Pet Details ==========
+2026-02-23 23:33:48 INFO  PetTests - User update validated successfully.
+2026-02-23 23:33:48 INFO  PetTests - ========== Deleting User ==========
+2026-02-23 23:43:25 INFO  Utils - [TestNG] Running:
+  C:\Users\deepa.jangid\AppData\Local\JetBrains\IntelliJIdea2025.2\temp-testng-customsuite.xml
+
+2026-02-23 23:43:25 INFO  PetTests - ========== Test Data Setup Started ==========
+2026-02-23 23:43:25 INFO  PetTests - Generated User Test Data: api.payload.Pet@63c5efee
+2026-02-23 23:43:25 INFO  PetTests - ========== Test Data Setup Completed ==========
+2026-02-23 23:43:25 INFO  PetTests - ========== Creating New Pet ==========
+2026-02-23 23:43:30 INFO  PetTests - Pet created successfully with ID: 9223372036854775807
+2026-02-23 23:43:30 INFO  PetTests - ========== Fetching Created Pet ==========
+2026-02-23 23:43:30 INFO  PetTests - Fetching pet with petid: 9223372036854775807
+2026-02-23 23:43:32 INFO  PetTests - Response Status Code: 200
+2026-02-23 23:43:32 INFO  PetTests - Pet details retrieved successfully.
+2026-02-23 23:43:32 INFO  PetTests - ========== Updating Pet Details ==========
+2026-02-23 23:43:34 INFO  PetTests - User update validated successfully.
+2026-02-23 23:43:34 INFO  PetTests - ========== Deleting User ==========
+2026-02-23 23:43:35 INFO  PetTests - User deleted successfully.
+2026-02-23 23:47:49 INFO  Utils - [TestNG] Running:
+  C:\Users\deepa.jangid\Downloads\Project\PetStoreAutomation\testng.xml
+
+2026-02-23 23:47:49 INFO  PetTests - ========== Test Data Setup Started ==========
+2026-02-23 23:47:49 INFO  PetTests - Generated User Test Data: api.payload.Pet@73e132e0
+2026-02-23 23:47:49 INFO  PetTests - ========== Test Data Setup Completed ==========
+2026-02-23 23:47:49 INFO  PetTests - ========== Creating New Pet ==========
+2026-02-23 23:47:53 INFO  PetTests - Pet created successfully with ID: 9223372036854775807
+2026-02-23 23:47:53 INFO  PetTests - ========== Fetching Created Pet ==========
+2026-02-23 23:47:53 INFO  PetTests - Fetching pet with petid: 9223372036854775807
+2026-02-23 23:47:55 INFO  PetTests - Response Status Code: 200
+2026-02-23 23:47:55 INFO  PetTests - Pet details retrieved successfully.
+2026-02-23 23:47:55 INFO  PetTests - ========== Updating Pet Details ==========
+2026-02-23 23:47:57 INFO  PetTests - User update validated successfully.
+2026-02-23 23:47:57 INFO  PetTests - ========== Deleting User ==========
+2026-02-23 23:47:58 INFO  PetTests - User deleted successfully.

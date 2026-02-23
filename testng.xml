@@ -9,7 +9,7 @@
     <test name="UserTests">
 
         <classes>
-            <class name="api.test.UserTests2"/>
+            <class name="api.test.PetTests"/>
         </classes>
 
     </test>
